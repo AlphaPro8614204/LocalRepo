@@ -9,3 +9,7 @@ This is the LatestBranch
 This is my new commit
 <br>
 This is my new Car
+<br>
+This is the unstaged changes
+<br>
+Testing new line 
